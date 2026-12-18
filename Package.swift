@@ -15,7 +15,7 @@ let package = Package(
     targets: [
         .target(name: "SmartechNudgesSPM", dependencies: []),
         .binaryTarget(name: "SmartechNudges",
-                      url: "https://github.com/NetcoreSolutions/SmartechNudgesSPM/releases/download/9.0.40/SmartechNudges.xcframework.zip",
-                     checksum: "c5dcea0670237d7122612d12a7ab2fcdcafc69682327e850c3c924ef8823bf09")
+                      url: "https://github.com/NetcoreSolutions/SmartechNudgesSPM/releases/download/9.0.41/SmartechNudges.xcframework.zip",
+                     checksum: "ee6d7ba7c518055c8b5d21453bbcc0b57c06f774bc67af5b774fa39ba2bb1d76")
     ]
 )
